@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://open-gaming-audit.github.io/sitemap.xml
